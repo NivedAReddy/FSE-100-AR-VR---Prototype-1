@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FSE 100 - EV3 VR Prototype</title>
+  </head>
+  <body>
+    <div id="info">FSE 100 AR/VR Prototype: EV3 Autonomous Maze Runner</div>
+
+    <div id="legend">
+      <h3>Sensor Logic</h3>
+      <ul>
+        <li><span style="background: #4ade80"></span> Start</li>
+        <li>
+          <span style="background: #222222; border: 1px solid #555"></span>
+          Default Floor (Drive)
+        </li>
+        <li><span style="background: #60a5fa"></span> Checkpoint / Path</li>
+        <li><span style="background: #facc15"></span> Pause for 2s</li>
+        <li><span style="background: #f87171"></span> Stop (End)</li>
+      </ul>
+    </div>
+
+    <div id="controls">
+      <button id="btn-play">Play</button>
+      <button id="btn-pause">Pause</button>
+      <button id="btn-reset">Reset</button>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
